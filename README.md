@@ -20,7 +20,7 @@
 ---
 
 ### 🚀 What I'm Working On
-- 🌐 **[PullDL](https://pulldl.com)** — A modern, blazing-fast universal media downloader & file converter supporting 1,290+ platforms.
+- 🌐 **[PullDL](https://pulldl.com)** — A free online video downloader: paste a public link from YouTube, TikTok, Instagram, Facebook, X, Reddit, Vimeo and more, pick a quality up to 1080p (or MP3 audio), and save the file. No sign-up, no install.
 - 🧩 **[PullDL Browser Extension](https://github.com/pulldl/pulldl)** — Open-source browser helper (Chrome Web Store coming soon).
 - ⚙️ **High-Concurrency Distributed Systems** — Scalable microservices, video demuxing pipelines, and edge proxy networks.
 
