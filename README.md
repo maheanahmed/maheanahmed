@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://pulldl.com">
-  <img src="https://raw.githubusercontent.com/pulldl/.github/main/profile/pulldl-logo.png" width="96" height="96" alt="PullDL Logo" />
+  <img src="https://pulldl.com/brand-logo.webp" width="96" height="96" alt="PullDL Logo" />
 </a>
 
 # Hi there, I'm Mahean Ahmed 👋
@@ -14,7 +14,6 @@
 
 [![Website](https://img.shields.io/badge/Website-pulldl.com-00C853?style=flat-square&logo=google-chrome&logoColor=white)](https://pulldl.com)
 [![Mahean.com](https://img.shields.io/badge/Website-mahean.com-7C3AED?style=flat-square&logo=google-chrome&logoColor=white)](https://www.mahean.com)
-[![GitHub Org](https://img.shields.io/badge/Organization-PullDL-blue?style=flat-square&logo=github)](https://github.com/pulldl)
 [![Contact](https://img.shields.io/badge/Email-contact@mahean.com-orange?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@mahean.com)
 
 </div>
@@ -24,7 +23,7 @@
 ### 🚀 What I'm Building
 - 🌐 **[PullDL](https://pulldl.com)** — Free online video downloader: paste a public link from YouTube, TikTok, Instagram, Facebook, X, Reddit, Vimeo and more, pick a quality up to 4K (or MP3 audio), and save the file. No sign-up, no install.
 - 📖 **[mahean.com](https://www.mahean.com)** — Bangla serialised-fiction platform: 21 stories, 278 chapters — stories and audiobooks.
-- 🧩 **[PullDL Browser Extension](https://github.com/pulldl/pulldl)** — Open-source browser helper (Chrome Web Store coming soon).
+- 🧩 **PullDL Browser Extension** — Open-source browser helper (Chrome Web Store coming soon).
 - ⚙️ **High-Concurrency Distributed Systems** — Scalable microservices, video demuxing pipelines, and edge proxy networks.
 
 ---
